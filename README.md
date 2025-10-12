@@ -1,6 +1,7 @@
 # ANTLR-Interpreter
 This project develops an interpreter for a simple, custom-designed programming language using ANTLR (Another Tool for Language Recognition). It features a grammar specification with support for typed variable declarations, expressions, functions, and control flow constructs.
 
+## Grammar/Syntax Rules
 The grammar specifies the core syntactic elements of the language:
 * typed_idfr: Represents typed identifiers, such as int a.
 * init_expr: Handles variable declarations that include an initial assignment.
